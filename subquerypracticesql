@@ -1,0 +1,174 @@
+--Sub Queries in Oracle: 
+--=======================
+--1. Single row sub query
+--2. Multi row sub Query
+--3. Multi row multi column subquery
+--4. Co-related sub query
+
+
+CREATE TABLE employee (
+    id NUMBER(5) PRIMARY KEY,
+    name VARCHAR2(50),
+    age INT,
+    gender VARCHAR2(10),
+    department VARCHAR2(20),
+    salary INT,
+    date_of_joining DATE,
+    email VARCHAR2(100)
+);
+DROP TABLE employee;
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (1, 'John Doe', 29, 'Male', 'HR', 55000, TO_DATE('2021-04-15', 'YYYY-MM-DD'), 'john.doe@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (2, 'Jane Smith', 34, 'Female', 'SW', 62000, TO_DATE('2019-03-12', 'YYYY-MM-DD'), 'jane.smith@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (3, 'Sam Williams', NULL, NULL, 'Operations', 73000, TO_DATE('2020-06-25', 'YYYY-MM-DD'), 'sam.williams@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (4, 'Emily Brown', 30, 'Female', 'Testing', 67000, TO_DATE('2018-07-10', 'YYYY-MM-DD'), 'emily.brown@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (5, 'David Johnson', 32, NULL, 'HR', 75000, TO_DATE('2021-01-18', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (6, 'Sarah Lee', 27, 'Female', 'SW', 54000, TO_DATE('2022-09-05', 'YYYY-MM-DD'), 'sarah.lee@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (7, 'Michael Davis', NULL, NULL, 'Operations', 82000, TO_DATE('2018-12-20', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (8, 'Olivia Wilson', 25, 'Female', 'Testing', 66000, TO_DATE('2020-07-15', 'YYYY-MM-DD'), 'olivia.wilson@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (9, 'James Martinez', 40, 'Male', NULL, 59000, TO_DATE('2015-01-05', 'YYYY-MM-DD'), 'james.martinez@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (10, 'Sophia Taylor', 26, 'Female', 'SW', 70000, TO_DATE('2021-03-09', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (11, 'William Anderson', 33, 'Male', 'Operations', NULL, TO_DATE('2021-06-18', 'YYYY-MM-DD'), 'william.anderson@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (12, 'Lucas Thomas', 29, 'Male', 'Testing', 63000, TO_DATE('2020-02-25', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (13, 'Amelia Garcia', 31, 'Female', 'HR', 50000, TO_DATE('2019-11-05', 'YYYY-MM-DD'), 'amelia.garcia@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (14, 'Ethan White', 35, 'Male', NULL, NULL, TO_DATE('2020-03-25', 'YYYY-MM-DD'), 'ethan.white@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (15, 'Isabella Martinez', 32, 'Female', 'Testing', 64000, TO_DATE('2020-08-30', 'YYYY-MM-DD'), 'isabella.martinez@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (16, 'Daniel Lee', 28, 'Male', NULL, NULL, TO_DATE('2022-05-17', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (17, 'Charlotte Harris', 31, 'Female', 'Operations', 56000, NULL, 'charlotte.harris@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (18, 'Henry Clark', 40, 'Male', 'HR', 80000, TO_DATE('2020-03-25', 'YYYY-MM-DD'), 'henry.clark@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (19, 'Mia Young', 26, 'Female', 'SW', 60000, TO_DATE('2022-11-10', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (20, 'Jacob Scott', 37, 'Male', 'Testing', 71000, TO_DATE('2018-04-05', 'YYYY-MM-DD'), 'jacob.scott@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (21, 'Ella Adams', 27, 'Female', NULL, 54000, TO_DATE('2022-07-19', 'YYYY-MM-DD'), 'ella.adams@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (22, 'Aiden Robinson', 30, 'Male', 'SW', NULL, TO_DATE('2021-02-28', 'YYYY-MM-DD'), 'aiden.robinson@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (23, 'Lily Carter', 33, NULL, 'Operations', 75000, NULL, 'lily.carter@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (24, 'Benjamin Lewis', 37, NULL, 'Testing', 69000, TO_DATE('2020-09-10', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (25, 'Chloe Walker', 31, 'Female', 'HR', 64000, TO_DATE('2019-04-22', 'YYYY-MM-DD'), 'chloe.walker@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (26, 'Matthew Hall', NULL, NULL, 'SW', 72000, NULL, 'matthew.hall@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (27, 'Charlotte King', 32, 'Female', 'Operations', 78000, TO_DATE('2021-11-30', 'YYYY-MM-DD'), 'charlotte.king@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (28, 'Elijah Allen', 26, 'Male', 'HR', 58000, TO_DATE('2021-02-01', 'YYYY-MM-DD'), 'elijah.allen@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (29, 'Zoe Wright', 29, 'Female', 'Testing', 71000, TO_DATE('2020-09-14', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (30, 'Alexander Green', 41, 'Male', 'SW', 83000, NULL, 'alexander.green@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (31, 'Ava Mitchell', 26, 'Female', 'HR', 57000, TO_DATE('2022-08-19', 'YYYY-MM-DD'), 'ava.mitchell@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (32, 'Oliver Martin', NULL, 'Male', 'SW', 66000, TO_DATE('2021-01-11', 'YYYY-MM-DD'), 'oliver.martin@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (33, 'Amos Turner', 28, 'Male', NULL, NULL, TO_DATE('2022-04-22', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (34, 'Ruby Harris', 30, 'Female', 'Testing', 71000, NULL, 'ruby.harris@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (35, 'Jack Carter', NULL, 'Male', 'SW', 75000, TO_DATE('2021-03-17', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (36, 'Liam Allen', 37, 'Male', 'Operations', 73000, TO_DATE('2022-07-10', 'YYYY-MM-DD'), 'liam.allen@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (37, 'Sophie Hill', 30, 'Female', 'HR', 56000, TO_DATE('2019-10-03', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (38, 'Charlie Scott', 29, 'Male', 'SW', 68000, TO_DATE('2021-05-09', 'YYYY-MM-DD'), 'charlie.scott@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (39, 'Alice Young', 32, 'Female', 'Testing', NULL, TO_DATE('2020-12-25', 'YYYY-MM-DD'), 'alice.young@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (40, 'Daniel Young', 35, 'Male', 'Operations', 70000, TO_DATE('2021-11-11', 'YYYY-MM-DD'), 'daniel.young@example.com');
+
+
+SELECT *FROM employee;
+
+--1.single row sub queries
+
+SELECT * FROM employee WHERE salary =55000;
+
+SELECT *FROM employee WHERE salary=(SELECT MAX(salary) FROM employee);
+
+SELECT *FROM employee WHERE salary<=(SELECT AVG(salary) FROM employee);
+
+-- multi row subquery we use mostly(IN,NOT IN,>ANY,<ANY,>ALL,<ALL)
+
+SELECT * FROM employee WHERE id IN (SELECT DISTINCT id FROM employee WHERE salary > 65000);
+
+SELECT * FROM employee WHERE salary IN (SELECT MAX(salary) FROM employee GROUP BY id) ORDER BY id;
+
+
+-- multi column subquery
+
+SELECT *FROM employee WHERE (id,salary) IN(SELECT id,MAX(salary) FROM employee GROUP BY id);
+
+-- any
+SELECT *FROM employee WHERE id> ANY(10,15,20) ORDER BY id;
+
+SELECT *FROM employee WHERE id< ANY(10,15,20) ORDER BY id;
+
+--all
+SELECT *FROM employee WHERE id> ALL(10,15,20) ORDER BY id;
+
+SELECT *FROM employee WHERE id< ALL(10,15,20) ORDER BY id;
+
+--not in
+SELECT *FROM employee WHERE id NOT IN(SELECT DISTINCT id FROM employee WHERE salary IS NOT NULL);
+

@@ -1,0 +1,35 @@
+--    TRIGGERS
+
+-- CREATE OR REPLACE TRIGGER trigger_name
+-- [BEFORE/AFTER] [INSERT/DELETE/UPDATE]
+-- ON table_name
+-- [FOR EACH ROW] --  optional(only for row level)
+-- DECLARE
+-- BEGIN
+-- END;
+
+SET SERVEROUTPUT ON;
+
+SELECT *FROM employee;
+
+UPDATE employee SET age=30 WHERE id =46;
+
+CREATE OR REPLACE TRIGGER sample_trigger
+BEFORE UPDATE ON employee
+BEGIN
+    DBMS_OUTPUT.PUT_LINE('Triggers are fired');
+END;
+/
+
+
+
+UPDATE employee SET age=30 WHERE id =46;
+
+CREATE OR REPLACE TRIGGER sample_trigger
+BEFORE UPDATE ON employee
+FOR EACH ROW
+BEGIN
+    DBMS_OUTPUT.PUT_LINE('Triggers are fired');
+END;
+/
+

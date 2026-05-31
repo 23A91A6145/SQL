@@ -1,0 +1,161 @@
+        -- DML and DDL Commands.
+
+CREATE TABLE employee (
+    id NUMBER(5) PRIMARY KEY,
+    name VARCHAR2(50),
+    age INT,
+    gender VARCHAR2(10),
+    department VARCHAR2(20),
+    salary INT,
+    date_of_joining DATE,
+    email VARCHAR2(100)
+);
+DROP TABLE employee;
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (1, 'John Doe', 29, 'Male', 'HR', 55000, TO_DATE('2021-04-15', 'YYYY-MM-DD'), 'john.doe@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (2, 'Jane Smith', 34, 'Female', 'SW', 62000, TO_DATE('2019-03-12', 'YYYY-MM-DD'), 'jane.smith@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (3, 'Sam Williams', NULL, NULL, 'Operations', 73000, TO_DATE('2020-06-25', 'YYYY-MM-DD'), 'sam.williams@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (4, 'Emily Brown', 30, 'Female', 'Testing', 67000, TO_DATE('2018-07-10', 'YYYY-MM-DD'), 'emily.brown@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (5, 'David Johnson', 32, NULL, 'HR', 75000, TO_DATE('2021-01-18', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (6, 'Sarah Lee', 27, 'Female', 'SW', 54000, TO_DATE('2022-09-05', 'YYYY-MM-DD'), 'sarah.lee@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (7, 'Michael Davis', NULL, NULL, 'Operations', 82000, TO_DATE('2018-12-20', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (8, 'Olivia Wilson', 25, 'Female', 'Testing', 66000, TO_DATE('2020-07-15', 'YYYY-MM-DD'), 'olivia.wilson@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (9, 'James Martinez', 40, 'Male', NULL, 59000, TO_DATE('2015-01-05', 'YYYY-MM-DD'), 'james.martinez@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (10, 'Sophia Taylor', 26, 'Female', 'SW', 70000, TO_DATE('2021-03-09', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (11, 'William Anderson', 33, 'Male', 'Operations', NULL, TO_DATE('2021-06-18', 'YYYY-MM-DD'), 'william.anderson@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (12, 'Lucas Thomas', 29, 'Male', 'Testing', 63000, TO_DATE('2020-02-25', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (13, 'Amelia Garcia', 31, 'Female', 'HR', 50000, TO_DATE('2019-11-05', 'YYYY-MM-DD'), 'amelia.garcia@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (14, 'Ethan White', 35, 'Male', NULL, NULL, TO_DATE('2020-03-25', 'YYYY-MM-DD'), 'ethan.white@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (15, 'Isabella Martinez', 32, 'Female', 'Testing', 64000, TO_DATE('2020-08-30', 'YYYY-MM-DD'), 'isabella.martinez@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (16, 'Daniel Lee', 28, 'Male', NULL, NULL, TO_DATE('2022-05-17', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (17, 'Charlotte Harris', 31, 'Female', 'Operations', 56000, NULL, 'charlotte.harris@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (18, 'Henry Clark', 40, 'Male', 'HR', 80000, TO_DATE('2020-03-25', 'YYYY-MM-DD'), 'henry.clark@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (19, 'Mia Young', 26, 'Female', 'SW', 60000, TO_DATE('2022-11-10', 'YYYY-MM-DD'), NULL);
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (20, 'Jacob Scott', 37, 'Male', 'Testing', 71000, TO_DATE('2018-04-05', 'YYYY-MM-DD'), 'jacob.scott@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (21, 'Ella Adams', 27, 'Female', NULL, 54000, TO_DATE('2022-07-19', 'YYYY-MM-DD'), 'ella.adams@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (22, 'Aiden Robinson', 30, 'Male', 'SW', NULL, TO_DATE('2021-02-28', 'YYYY-MM-DD'), 'aiden.robinson@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (23, 'Lily Carter', 33, NULL, 'Operations', 75000, NULL, 'lily.carter@example.com');
+
+INSERT INTO employee (id, name, age, gender, department, salary, date_of_joining, email) 
+VALUES (24, 'Benjamin Lewis', 37, NULL, 'Testing', 69000, TO_DATE('2020-09-10', 'YYYY-MM-DD'), NULL);
+
+
+
+commit;
+ROLLBACK;
+
+UPDATE employee
+SET age=20
+WHERE id=2;
+
+SELECT *FROM employee;
+ROLLBACK;
+
+-- altering
+ALTER TABLE employee
+ADD experience INT;
+
+ALTER TABLE employee
+DROP column experience;
+
+ALTER TABLE employee
+MODIFY experience VARCHAR(10);
+
+ALTER TABLE employee
+MODIFY experience INT;
+
+ALTER TABLE employee
+RENAME COLUMN age TO works;
+
+--RENAME
+
+RENAME employee TO employees;
+
+ALTER TABLE employees
+RENAME COLUMN works TO age;
+
+--modify
+
+ALTER TABLE employees
+MODIFY experience INT;
+
+--truncate
+
+TRUNCATE TABLE employees;
+
+--drop
+
+ALTER TABLE employees
+DROP COLUMN experience;
+
+DROP TABLE employee;
+
+SELECT *FROM employees;
+
+--describe
+DESC employee;
+
+-- update
+
+UPDATE TABLE employee
+SET gender='female'
+WHERE id=3;
+SELECT id,age,gender FROM employee;
+
+ROLLBACK; --It will be use only for dml commands
+
+--DELETE
+
+DELETE FROM employee WHERE gender='Female';
+SELECT *FROM employee;
+
+DROP TABLE employee;
+
+    
+
+

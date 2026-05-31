@@ -1,0 +1,118 @@
+CREATE TABLE Sales_Data(order_id varchar(20), order_date date, ship_date date, 
+customer_name varchar(30), region varchar(10), city varchar(20), category varchar(20),
+product_id varchar(50), sales float, quantity float, profit float);
+
+ 
+insert into Sales_Data values('CA-2020-152156', to_date('2020-11-08', 'YYYY-MM-DD'), TO_DATE('2020-11-11', 'YYYY-MM-DD'), 'Claire Gute','South','Henderson','Furniture','FUR-BO-10001798',261.96,2,41.9136);
+insert into Sales_Data values('CA-2020-152156', to_date('2020-11-08', 'YYYY-MM-DD'), to_date('2020-11-11', 'YYYY-MM-DD'), 'Claire Gute','South','Henderson','Furniture','FUR-CH-10000454',731.94,3,219.582);
+insert into Sales_Data values('CA-2020-138688', to_date('2020-06-12', 'YYYY-MM-DD'), to_date('2020-06-16','YYYY-MM-DD'), 'Darrin Van Huff','West','Los Angeles','Office Supplies','OFF-LA-10000240',14.62,2,6.8714);
+insert into Sales_Data values('US-2019-108966', to_date('2019-10-11', 'YYYY-MM-DD'), to_date('2019-10-18','YYYY-MM-DD'), 'Sean ODonnell','South','Fort Lauderdale','Furniture','FUR-TA-10000577',957.577,5,-383.031);
+insert into Sales_Data values('US-2019-108966', to_date('2019-10-11', 'YYYY-MM-DD'), to_date('2019-10-18','YYYY-MM-DD'), 'Sean ODonnell','South','Fort Lauderdale','Office Supplies','OFF-ST-10000760',22.368,2,2.5164);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Furniture','FUR-FU-10001487',48.86,7,14.1694);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Office Supplies','OFF-AR-10002833',7.28,4,1.9656);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Technology','TEC-PH-10002275',907.152,6,90.7152);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Office Supplies','OFF-BI-10003910',18.504,3,5.7825);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Office Supplies','OFF-AP-10002892',114.9,5,34.47);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Furniture','FUR-TA-10001539',1706.18,9,85.3092);
+insert into Sales_Data values('CA-2018-115812', to_date('2018-06-09', 'YYYY-MM-DD'), to_date('2018-06-14','YYYY-MM-DD'), 'Brosina Hoffman','West','Los Angeles','Technology','TEC-PH-10002033',911.424,4,68.3568);
+insert into Sales_Data values('CA-2021-114412', to_date('2021-04-15',  'YYYY-MM-DD'), to_date('2021-04-20','YYYY-MM-DD'), 'Andrew Allen','South','Concord','Office Supplies','OFF-PA-10002365',15.552,3,5.4432);
+insert into Sales_Data values('CA-2020-161389', to_date('2020-12-05', 'YYYY-MM-DD'), to_date('2020-12-10','YYYY-MM-DD'), 'Irene Maddox','West','Seattle','Office Supplies','OFF-BI-10003656',407.976,3,132.592);
+insert into Sales_Data values('US-2019-118983', to_date('2019-11-22', 'YYYY-MM-DD'), to_date('2019-11-26','YYYY-MM-DD'), 'Harold Pawlan','Central','Fort Worth','Office Supplies','OFF-AP-10002311',68.81,5,-123.858);
+insert into Sales_Data values('US-2019-118983', to_date('2019-11-22', 'YYYY-MM-DD'), to_date('2019-11-26','YYYY-MM-DD'), 'Harold Pawlan','Central','Fort Worth','Office Supplies','OFF-BI-10000756',2.544,3,-3.816);
+insert into Sales_Data values('CA-2018-105893', to_date('2018-11-11', 'YYYY-MM-DD'), to_date('2018-11-18','YYYY-MM-DD'), 'Pete Kriz','Central','Madison','Office Supplies','OFF-ST-10004186',665.88,6,13.3176);
+insert into Sales_Data values('CA-2018-167164', to_date('2018-05-13', 'YYYY-MM-DD'), to_date('2018-05-15','YYYY-MM-DD'), 'Alejandro Grove','West','West Jordan','Office Supplies','OFF-ST-10000107',55.5,2,9.99);
+insert into Sales_Data values('CA-2018-143336', to_date('2018-08-27', 'YYYY-MM-DD'), to_date('2018-09-01','YYYY-MM-DD'), 'Zuschuss Donatelli','West','San Francisco','Office Supplies','OFF-AR-10003056',8.56,2,2.4824);
+insert into Sales_Data values('CA-2018-143336', to_date('2018-08-27', 'YYYY-MM-DD'), to_date('2018-09-01','YYYY-MM-DD'), 'Zuschuss Donatelli','West','San Francisco','Technology','TEC-PH-10001949',213.48,3,16.011);
+insert into Sales_Data values('CA-2018-143336', to_date('2018-08-27', 'YYYY-MM-DD'), to_date('2018-09-01','YYYY-MM-DD'), 'Zuschuss Donatelli','West','San Francisco','Office Supplies','OFF-BI-10002215',22.72,4,7.384);
+insert into Sales_Data values('CA-2020-137330', to_date('2020-12-09', 'YYYY-MM-DD'), to_date('2020-12-13','YYYY-MM-DD'), 'Ken Black','Central','Fremont','Office Supplies','OFF-AR-10000246',19.46,7,5.0596);
+insert into Sales_Data values('CA-2020-137330', to_date('2020-12-09', 'YYYY-MM-DD'), to_date('2020-12-13','YYYY-MM-DD'), 'Ken Black','Central','Fremont','Office Supplies','OFF-AP-10001492',60.34,7,15.6884);
+insert into Sales_Data values('US-2021-156909', to_date('2021-07-16', 'YYYY-MM-DD'), to_date('2021-07-18','YYYY-MM-DD'), 'Sandra Flanagan','East','Philadelphia','Furniture','FUR-CH-10002774',71.372,2,-1.0196);
+insert into Sales_Data values('CA-2019-106320', to_date('2019-09-25', 'YYYY-MM-DD'), to_date('2019-09-30','YYYY-MM-DD'), 'Emily Burns','West','Orem','Furniture','FUR-TA-10000577',1044.63,3,240.265);
+insert into Sales_Data values('CA-2020-121755', to_date('2020-01-16', 'YYYY-MM-DD'), to_date('2020-01-20','YYYY-MM-DD'), 'Eric Hoffmann','West','Los Angeles','Office Supplies','OFF-BI-10001634',11.648,2,4.2224);
+insert into Sales_Data values('CA-2020-121755', to_date('2020-01-16', 'YYYY-MM-DD'), to_date('2020-01-20','YYYY-MM-DD'), 'Eric Hoffmann','West','Los Angeles','Technology','TEC-AC-10003027',90.57,3,11.7741);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Furniture','FUR-BO-10004834',3083.43,7,-1665.05);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Office Supplies','OFF-BI-10000474',9.618,2,-7.0532);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Furniture','FUR-FU-10004848',124.2,3,15.525);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Office Supplies','OFF-EN-10001509',3.264,2,1.1016);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Office Supplies','OFF-AR-10004042',86.304,6,9.7092);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Office Supplies','OFF-BI-10001525',6.858,6,-5.715);
+insert into Sales_Data values('US-2019-150630', to_date('2019-09-17', 'YYYY-MM-DD'), to_date('2019-09-21','YYYY-MM-DD'), 'Tracy Blumstein','East','Philadelphia','Office Supplies','OFF-AR-10001683',15.76,2,3.546);
+insert into Sales_Data values('CA-2021-107727', to_date('2021-10-19', 'YYYY-MM-DD'), to_date('2021-10-23','YYYY-MM-DD'), 'Matt Abelman','Central','Houston','Office Supplies','OFF-PA-10000249',29.472,3,9.9468);
+insert into Sales_Data values('CA-2020-117590', to_date('2020-12-08', 'YYYY-MM-DD'), to_date('2020-12-10','YYYY-MM-DD'), 'Gene Hale','Central','Richardson','Technology','TEC-PH-10004977',1097.54,7,123.474);
+insert into Sales_Data values('CA-2020-117590', to_date('2020-12-08', 'YYYY-MM-DD'), to_date('2020-12-10','YYYY-MM-DD'), 'Gene Hale','Central','Richardson','Furniture','FUR-FU-10003664',190.92,5,-147.963);
+insert into Sales_Data values('CA-2019-117415', to_date('2019-12-27', 'YYYY-MM-DD'), to_date('2019-12-31','YYYY-MM-DD'), 'Steve Nguyen','Central','Houston','Office Supplies','OFF-EN-10002986',113.328,9,35.415);
+insert into Sales_Data values('CA-2019-117415', to_date('2019-12-27', 'YYYY-MM-DD'), to_date('2019-12-31','YYYY-MM-DD'), 'Steve Nguyen','Central','Houston','Furniture','FUR-BO-10002545',532.399,3,-46.9764);
+insert into Sales_Data values('CA-2019-117415', to_date('2019-12-27', 'YYYY-MM-DD'), to_date('2019-12-31','YYYY-MM-DD'), 'Steve Nguyen','Central','Houston','Furniture','FUR-CH-10004218',212.058,3,-15.147);
+insert into Sales_Data values('CA-2019-117415', to_date('2019-12-27', 'YYYY-MM-DD'), to_date('2019-12-31','YYYY-MM-DD'), 'Steve Nguyen','Central','Houston','Technology','TEC-PH-10000486',371.168,4,41.7564);
+insert into Sales_Data values('CA-2021-120999', to_date('2021-09-10', 'YYYY-MM-DD'), to_date('2021-09-15','YYYY-MM-DD'), 'Linda Cazamias','Central','Naperville','Technology','TEC-PH-10004093',147.168,4,16.5564);
+insert into Sales_Data values('CA-2020-101343', to_date('2020-07-17', 'YYYY-MM-DD'), to_date('2020-07-22','YYYY-MM-DD'), 'Ruben Ausman','West','Los Angeles','Office Supplies','OFF-ST-10003479',77.88,2,3.894);
+insert into Sales_Data values('CA-2021-139619', to_date('2021-09-19', 'YYYY-MM-DD'), to_date('2021-09-23','YYYY-MM-DD'), 'Erin Smith','South','Melbourne','Office Supplies','OFF-ST-10003282',95.616,2,9.5616);
+insert into Sales_Data values('CA-2020-118255', to_date('2020-03-11', 'YYYY-MM-DD'), to_date('2020-03-13','YYYY-MM-DD'), 'Odella Nelson','Central','Eagan','Technology','TEC-AC-10000171',45.98,2,19.7714);
+insert into Sales_Data values('CA-2020-118255', to_date('2020-03-11', 'YYYY-MM-DD'), to_date('2020-03-13','YYYY-MM-DD'), 'Odella Nelson','Central','Eagan','Office Supplies','OFF-BI-10003291',17.46,2,8.2062);
+insert into Sales_Data values('CA-2018-146703', to_date('2018-10-20', 'YYYY-MM-DD'), to_date('2018-10-25','YYYY-MM-DD'), 'Patrick ODonnell','Central','Westland','Office Supplies','OFF-ST-10001713',211.96,4,8.4784);
+insert into Sales_Data values('CA-2020-169194', to_date('2020-06-20', 'YYYY-MM-DD'), to_date('2020-06-25','YYYY-MM-DD'), 'Lena Hernandez','East','Dover','Technology','TEC-AC-10002167',45,3,4.95);
+insert into Sales_Data values('CA-2020-169194', to_date('2020-06-20', 'YYYY-MM-DD'), to_date('2020-06-25','YYYY-MM-DD'), 'Lena Hernandez','East','Dover','Technology','TEC-PH-10003988',21.8,2,6.104);
+insert into Sales_Data values('CA-2019-115742', to_date('2019-04-18', 'YYYY-MM-DD'), to_date('2019-04-22','YYYY-MM-DD'), 'Darren Powers','Central','New Albany','Office Supplies','OFF-BI-10004410',38.22,6,17.9634);
+insert into Sales_Data values('CA-2019-115742', to_date('2019-04-18', 'YYYY-MM-DD'), to_date('2019-04-22','YYYY-MM-DD'), 'Darren Powers','Central','New Albany','Office Supplies','OFF-LA-10002762',75.18,6,35.3346);
+insert into Sales_Data values('CA-2019-115742', to_date('2019-04-18', 'YYYY-MM-DD'), to_date('2019-04-22','YYYY-MM-DD'), 'Darren Powers','Central','New Albany','Furniture','FUR-FU-10001706',6.16,2,2.9568);
+insert into Sales_Data values('CA-2019-115742', to_date('2019-04-18', 'YYYY-MM-DD'), to_date('2019-04-22','YYYY-MM-DD'), 'Darren Powers','Central','New Albany','Furniture','FUR-CH-10003061',89.99,1,17.0981);
+insert into Sales_Data values('CA-2020-105816', to_date('2020-12-11', 'YYYY-MM-DD'), to_date('2020-12-17','YYYY-MM-DD'), 'Janet Molinari','East','New York City','Office Supplies','OFF-FA-10000304',15.26,7,6.2566);
+insert into Sales_Data values('CA-2020-105816', to_date('2020-12-11', 'YYYY-MM-DD'), to_date('2020-12-17','YYYY-MM-DD'), 'Janet Molinari','East','New York City','Technology','TEC-PH-10002447',1029.95,5,298.685);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Office Supplies','OFF-ST-10000604',208.56,6,52.14);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Office Supplies','OFF-PA-10001569',32.4,5,15.552);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Furniture','FUR-CH-10003968',319.41,5,7.098);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Office Supplies','OFF-PA-10000587',14.56,2,6.9888);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Technology','TEC-AC-10002167',30,2,3.3);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Office Supplies','OFF-BI-10001460',48.48,4,16.362);
+insert into Sales_Data values('CA-2020-111682', to_date('2020-06-17', 'YYYY-MM-DD'), to_date('2020-06-18','YYYY-MM-DD'), 'Ted Butterfield','East','Troy','Office Supplies','OFF-AR-10001868',1.68,1,0.84);
+insert into Sales_Data values('CA-2019-135545', to_date('2019-11-24', 'YYYY-MM-DD'), to_date('2019-11-30','YYYY-MM-DD'), 'Kunst Miller','West','Los Angeles','Technology','TEC-AC-10004633',13.98,2,6.1512);
+insert into Sales_Data values('CA-2019-135545', to_date('2019-11-24', 'YYYY-MM-DD'), to_date('2019-11-30','YYYY-MM-DD'), 'Kunst Miller','West','Los Angeles','Office Supplies','OFF-BI-10001078',25.824,6,9.3612);
+insert into Sales_Data values('CA-2019-135545', to_date('2019-11-24', 'YYYY-MM-DD'), to_date('2019-11-30','YYYY-MM-DD'), 'Kunst Miller','West','Los Angeles','Office Supplies','OFF-PA-10003892',146.73,3,68.9631);
+insert into Sales_Data values('CA-2019-135545', to_date('2019-11-24', 'YYYY-MM-DD'), to_date('2019-11-30','YYYY-MM-DD'), 'Kunst Miller','West','Los Angeles','Furniture','FUR-FU-10000397',79.76,4,22.3328);
+insert into Sales_Data values('US-2019-164175', to_date('2019-04-30', 'YYYY-MM-DD'), to_date('2019-05-05','YYYY-MM-DD'), 'Paul Stevenson','Central','Chicago','Furniture','FUR-CH-10001146',213.115,5,-15.2225);
+insert into Sales_Data values('CA-2018-106376', to_date('2018-12-05', 'YYYY-MM-DD'), to_date('2018-12-10','YYYY-MM-DD'), 'Brendan Sweed','West','Gilbert','Office Supplies','OFF-AR-10002671',1113.02,8,111.302);
+insert into Sales_Data values('CA-2018-106376', to_date('2018-12-05', 'YYYY-MM-DD'), to_date('2018-12-10','YYYY-MM-DD'), 'Brendan Sweed','West','Gilbert','Technology','TEC-PH-10002726',167.968,4,62.988);
+insert into Sales_Data values('CA-2020-119823', to_date('2020-06-04', 'YYYY-MM-DD'), to_date('2020-06-06','YYYY-MM-DD'), 'Karen Daniels','South','Springfield','Office Supplies','OFF-PA-10000482',75.88,2,35.6636);
+insert into Sales_Data values('CA-2020-106075', to_date('2020-09-18', 'YYYY-MM-DD'), to_date('2020-09-23','YYYY-MM-DD'), 'Henry MacAllister','East','New York City','Office Supplies','OFF-BI-10004654',4.616,1,1.731);
+insert into Sales_Data values('CA-2021-114440', to_date('2021-09-14', 'YYYY-MM-DD'), to_date('2021-09-17','YYYY-MM-DD'), 'Tracy Blumstein','Central','Jackson','Office Supplies','OFF-PA-10004675',19.05,3,8.763);
+insert into Sales_Data values('US-2019-134026', to_date('2019-04-26', 'YYYY-MM-DD'), to_date('2019-05-02','YYYY-MM-DD'), 'Joel Eaton','South','Memphis','Furniture','FUR-CH-10000513',831.936,8,-114.391);
+insert into Sales_Data values('US-2019-134026', to_date('2019-04-26', 'YYYY-MM-DD'), to_date('2019-05-02','YYYY-MM-DD'), 'Joel Eaton','South','Memphis','Furniture','FUR-FU-10003708',97.04,2,1.213);
+insert into Sales_Data values('US-2019-134026', to_date('2019-04-26', 'YYYY-MM-DD'), to_date('2019-05-02','YYYY-MM-DD'), 'Joel Eaton','South','Memphis','Office Supplies','OFF-ST-10004123',72.784,1,-18.196);
+insert into Sales_Data values('US-2021-118038', to_date('2021-12-09', 'YYYY-MM-DD'), to_date('2021-12-11','YYYY-MM-DD'), 'Ken Brennan','Central','Houston','Office Supplies','OFF-BI-10004182',1.248,3,-1.9344);
+insert into Sales_Data values('US-2021-118038', to_date('2021-12-09', 'YYYY-MM-DD'), to_date('2021-12-11','YYYY-MM-DD'), 'Ken Brennan','Central','Houston','Furniture','FUR-FU-10000260',9.708,3,-5.8248);
+insert into Sales_Data values('US-2021-118038', to_date('2021-12-09', 'YYYY-MM-DD'), to_date('2021-12-11','YYYY-MM-DD'), 'Ken Brennan','Central','Houston','Office Supplies','OFF-ST-10000615',27.24,3,2.724);
+insert into Sales_Data values('US-2018-147606', to_date('2018-11-26', 'YYYY-MM-DD'), to_date('2018-12-01','YYYY-MM-DD'), 'Joel Eaton','Central','Houston','Furniture','FUR-FU-10003194',19.3,5,-14.475);
+insert into Sales_Data values('CA-2020-127208', to_date('2020-06-12', 'YYYY-MM-DD'), to_date('2020-06-15','YYYY-MM-DD'), 'Stewart Carmichael','South','Decatur','Office Supplies','OFF-AP-10002118',208.16,1,56.2032);
+insert into Sales_Data values('CA-2020-127208', to_date('2020-06-12', 'YYYY-MM-DD'), to_date('2020-06-15','YYYY-MM-DD'), 'Stewart Carmichael','South','Decatur','Office Supplies','OFF-BI-10002309',16.74,3,8.0352);
+insert into Sales_Data values('CA-2018-139451', to_date('2018-10-12', 'YYYY-MM-DD'), to_date('2018-10-16','YYYY-MM-DD'), 'Duane Noonan','West','San Francisco','Office Supplies','OFF-AR-10002053',14.9,5,4.172);
+insert into Sales_Data values('CA-2018-139451', to_date('2018-10-12', 'YYYY-MM-DD'), to_date('2018-10-16','YYYY-MM-DD'), 'Duane Noonan','West','San Francisco','Office Supplies','OFF-ST-10002370',21.39,1,6.2031);
+insert into Sales_Data values('CA-2019-149734', to_date('2019-09-03', 'YYYY-MM-DD'), to_date('2019-09-08','YYYY-MM-DD'), 'Julie Creighton','South','Durham','Office Supplies','OFF-EN-10000927',200.984,7,62.8075);
+insert into Sales_Data values('US-2021-119662', to_date('2021-11-13', 'YYYY-MM-DD'), to_date('2021-11-16','YYYY-MM-DD'), 'Christopher Schild','Central','Chicago','Office Supplies','OFF-ST-10003656',230.376,3,-48.9549);
+insert into Sales_Data values('CA-2021-140088', to_date('2021-05-28', 'YYYY-MM-DD'), to_date('2021-05-30','YYYY-MM-DD'), 'Patrick ODonnell','South','Columbia','Furniture','FUR-CH-10000863',301.96,2,33.2156);
+insert into Sales_Data values('CA-2021-155558', to_date('2021-10-26', 'YYYY-MM-DD'), to_date('2021-11-02','YYYY-MM-DD'), 'Paul Gonzalez','Central','Rochester','Technology','TEC-AC-10001998',19.99,1,6.7966);
+insert into Sales_Data values('CA-2021-155558', to_date('2021-10-26', 'YYYY-MM-DD'), to_date('2021-11-02','YYYY-MM-DD'), 'Paul Gonzalez','Central','Rochester','Office Supplies','OFF-LA-10000134',6.16,2,2.9568);
+insert into Sales_Data values('CA-2020-159695', to_date('2020-04-05', 'YYYY-MM-DD'), to_date('2020-04-10','YYYY-MM-DD'), 'Gary Mitchum','Central','Houston','Office Supplies','OFF-ST-10003442',158.368,7,13.8572);
+insert into Sales_Data values('CA-2020-109806', to_date('2020-09-17', 'YYYY-MM-DD'), to_date('2020-09-22','YYYY-MM-DD'), 'Jim Sink','West','Los Angeles','Office Supplies','OFF-AR-10004930',20.1,3,6.633);
+insert into Sales_Data values('CA-2020-109806', to_date('2020-09-17', 'YYYY-MM-DD'), to_date('2020-09-22','YYYY-MM-DD'), 'Jim Sink','West','Los Angeles','Technology','TEC-PH-10004093',73.584,2,8.2782);
+insert into Sales_Data values('CA-2020-109806', to_date('2020-09-17', 'YYYY-MM-DD'), to_date('2020-09-22','YYYY-MM-DD'), 'Jim Sink','West','Los Angeles','Office Supplies','OFF-PA-10000304',6.48,1,3.1104);
+insert into Sales_Data values('CA-2019-149587', to_date('2019-01-31', 'YYYY-MM-DD'), to_date('2019-02-05','YYYY-MM-DD'), 'Karl Braun','Central','Minneapolis','Office Supplies','OFF-PA-10003177',12.96,2,6.2208);
+insert into Sales_Data values('CA-2019-149587', to_date('2019-01-31', 'YYYY-MM-DD'), to_date('2019-02-05','YYYY-MM-DD'), 'Karl Braun','Central','Minneapolis','Furniture','FUR-FU-10003799',53.34,3,16.5354);
+insert into Sales_Data values('CA-2019-149587', to_date('2019-01-31', 'YYYY-MM-DD'), to_date('2019-02-05','YYYY-MM-DD'), 'Karl Braun','Central','Minneapolis','Office Supplies','OFF-BI-10002852',32.96,2,16.1504);
+insert into Sales_Data values('US-2021-109484', to_date('2021-11-06', 'YYYY-MM-DD'), to_date('2021-11-12','YYYY-MM-DD'), 'Roger Barcio','West','Portland','Office Supplies','OFF-BI-10004738',5.682,1,-3.788);
+insert into Sales_Data values('CA-2021-161018', to_date('2021-11-09', 'YYYY-MM-DD'), to_date('2021-11-11','YYYY-MM-DD'), 'Parhena Norris','East','New York City','Furniture','FUR-FU-10000629',96.53,7,40.5426);
+insert into Sales_Data values('CA-2021-157833', to_date('2021-06-17', 'YYYY-MM-DD'), to_date('2021-06-20','YYYY-MM-DD'), 'Katherine Ducich','West','San Francisco','Office Supplies','OFF-BI-10001721',51.312,3,17.9592);
+insert into Sales_Data values('CA-2020-149223', to_date('2020-09-06', 'YYYY-MM-DD'), to_date('2020-09-11','YYYY-MM-DD'), 'Elpida Rittenbach','Central','Saint Paul','Office Supplies','OFF-AP-10000358',77.88,6,22.5852);
+insert into Sales_Data values('CA-2020-158568', to_date('2020-08-29', 'YYYY-MM-DD'), to_date('2020-09-02','YYYY-MM-DD'), 'Rick Bensley','Central','Chicago','Office Supplies','OFF-PA-10003256',64.624,7,22.6184);
+
+
+SELECT city ,SUM(sales) FROM Sales_data
+GROUP BY city;
+
+-- Find the Name, OrderID, City, Category,  of those who are ordered in between 2019 and 2021 from 'East' Region? 
+ 
+ SELECT customer_name,order_id,city,category FROM Sales_data
+ WHERE order_date BETWEEN TO_char(YYYY,'2019') AND TO_CHAR(YYYY,'2021') AND region ='East';
+
+SELECT *FROM Sales_data WHERE profit
+
+SEL 
